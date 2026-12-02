@@ -1,1 +1,57 @@
-.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Images Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 20px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Meri Images Gallery</h1>
+
+    <div class="gallery">
+        <!-- Image 1 -->
+        <img src="https://cdn.jsdelivr.net/gh/akhileshGarg80/giftappiamges@main/images/Screenshot%202026-12-02%20134435.png" alt="Screenshot 1">
+
+        <!-- Image 2 -->
+        <img src="https://cdn.jsdelivr.net/gh/akhileshGarg80/giftappiamges@main/images/Screenshot%202026-12-02%20140947.png" alt="Screenshot 2">
+
+        <!-- Image 3 -->
+        <img src="https://cdn.jsdelivr.net/gh/akhileshGarg80/giftappiamges@main/images/Screenshot%202026-12-02%20141248.png" alt="Screenshot 3">
+
+        <!-- Image 4 -->
+        <img src="https://cdn.jsdelivr.net/gh/akhileshGarg80/giftappiamges@main/images/Screenshot%202026-12-02%20142116.png" alt="Screenshot 4">
+
+        <!-- Image 5 -->
+        <img src="https://cdn.jsdelivr.net/gh/akhileshGarg80/giftappiamges@main/images/Screenshot%202026-12-02%20142137.png" alt="Screenshot 5">
+
+        <!-- Image 6 -->
+        <img src="https://cdn.jsdelivr.net/gh/akhileshGarg80/giftappiamges@main/images/Screenshot%202026-12-02%20142155.png" alt="Screenshot 6">
+    </div>
+
+</body>
+</html>
